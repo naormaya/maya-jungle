@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maya Jungle</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- external CSS file -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- external JavaScript file (defer = runs after the page has finished loading) -->
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== welcome screen: covers the page until the user enters the jungle ===== -->
+  <div id="welcome" class="welcome">
+    <h1 class="welcome-title">Maya Jungle</h1>
+    <p class="welcome-text">Turn on your speakers and get ready for the wild 🐾</p>
+    <button id="enter-btn" class="enter-btn">Enter the jungle 🌿</button>
+  </div>
+
+  <!-- ===== top part of the page ===== -->
+  <header class="top-container">
+    <h1 id="title"><span class="leaf">🌿</span> Maya Jungle <span class="leaf">🌿</span></h1>
+    <p id="instructions">Click on an animal or press its key on the keyboard to hear it</p>
+    <br>
+    <button id="music-btn" class="music-btn">🎵 Play jungle sounds</button>
+  </header>
+
+  <!-- ===== main part: the animals ===== -->
+  <main>
+    <section class="jungle">
+      <!-- every animal is a button. the second class name is the key that plays it -->
+      <button class="animal w">
+        <img src="./images/lion.jpg" alt="A lion lying in the grass">
+        <h2>Lion</h2>
+        <span class="key">W</span>
+      </button>
+
+      <button class="animal a">
+        <img src="./images/duck.jpg" alt="A male and a female mallard duck">
+        <h2>Duck</h2>
+        <span class="key">A</span>
+      </button>
+
+      <button class="animal s">
+        <img src="./images/monkey.jpg" alt="A capuchin monkey sitting on a branch">
+        <h2>Monkey</h2>
+        <span class="key">S</span>
+      </button>
+
+      <button class="animal d">
+        <img src="./images/parrot.jpg" alt="A blue and yellow macaw parrot">
+        <h2>Parrot</h2>
+        <span class="key">D</span>
+      </button>
+
+      <button class="animal j">
+        <img src="./images/snake.jpg" alt="A green mamba snake on a branch">
+        <h2>Snake</h2>
+        <span class="key">J</span>
+      </button>
+
+      <button class="animal k">
+        <img src="./images/frog.jpg" alt="A green tree frog with red eyes">
+        <h2>Frog</h2>
+        <span class="key">K</span>
+      </button>
+
+      <button class="animal l">
+        <img src="./images/wolf.jpg" alt="A grey wolf standing in the snow">
+        <h2>Wolf</h2>
+        <span class="key">L</span>
+      </button>
+    </section>
+
+    <!-- this area is updated by JavaScript -->
+    <section class="status">
+      <p id="now-playing">Choose an animal to start 🐾</p>
+      <p id="counter">Sounds played: 0</p>
+    </section>
+  </main>
+
+  <!-- ===== bottom part of the page ===== -->
+  <footer class="bottom-container">
+    <p>© Maya Jungle</p>
+  </footer>
+
+</body>
+
+</html>

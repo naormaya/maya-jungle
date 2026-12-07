@@ -1,0 +1,15 @@
+images/lion.jpg | Lion waiting in Namibia.jpg | Kevin Pluck | CC BY 2.0 | Wikimedia Commons
+images/duck.jpg | Anas platyrhynchos male female quadrat.jpg | This picture was realized by Richard Bar | CC BY-SA 2.5 | Wikimedia Commons
+images/monkey.jpg | Capuchin Costa Rica.jpg | David M. Jensen (Storkk) | CC BY-SA 3.0 | Wikimedia Commons
+images/parrot.jpg | Blue-and-Yellow-Macaw.jpg | Benjamint444 | GFDL 1.2 | Wikimedia Commons
+images/snake.jpg | Mamba Dendroaspis angusticeps.jpg | Holger Krisp | CC BY 3.0 | Wikimedia Commons
+images/frog.jpg | Red-eyed Tree Frog - Litoria chloris edit1.jpg | LiquidGhoul edited by Muhammad | CC BY-SA 3.0 | Wikimedia Commons
+images/wolf.jpg | Eurasian wolf 2.jpg | User:Mas3cf | CC BY-SA 4.0 | Wikimedia Commons
+sounds/lion.mp3 | Lion raring-sound1TamilNadu178.ogg | த*உழவன் | Public domain | Wikimedia Commons
+sounds/duck.mp3 | Anas platyrhynchos - Mallard - XC62258.ogg | Jonathon Jongsma | CC BY-SA 3.0 | Wikimedia Commons
+sounds/monkey.mp3 | Howler monkey.ogg | David O'Hara | CC BY 3.0 | Wikimedia Commons
+sounds/parrot.mp3 | Australian Ringneck Parrot.ogg | Mpadros | CC BY-SA 3.0 | Wikimedia Commons
+sounds/snake.mp3 | Rattlesnake.ogg |  | Public domain | Wikimedia Commons
+sounds/frog.mp3 | Single Frog Croak.oga | MichaeltheFox8621 | CC BY-SA 4.0 | Wikimedia Commons
+sounds/wolf.mp3 | Wolf howls.ogg |  | Public domain | Wikimedia Commons
+sounds/background.mp3 | Kevin MacLeod - Monkeys Spinning Monkeys.ogg | Kevin MacLeod | CC BY 3.0 | Wikimedia Commons
